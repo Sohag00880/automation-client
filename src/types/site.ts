@@ -1,0 +1,1 @@
+export type Site = { game_text?: string; period_hours?: 1 | 2 | null; next_run_at?: string | null; id: string; name: string; url: string; created_at: string; updated_at: string; account_count?: number };

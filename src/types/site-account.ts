@@ -1,0 +1,1 @@
+export type SiteAccount = { has_password?: boolean; login_required?: boolean; id: string; site_id: string; username: string; last_saved_at: string | null; last_opened_at: string | null; created_at: string; is_open: boolean; site_name?: string; site_url?: string };

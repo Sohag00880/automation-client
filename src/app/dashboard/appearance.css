@@ -1,0 +1,77 @@
+/* Readability is scoped to the right-hand workspace; sidebar sizing is unchanged. */
+.workspace-main { font-size: 15px; }
+.workspace-main .page-heading h1 { margin-top: 0; }
+.workspace-main .page-heading p:not(.eyebrow), .workspace-main .section-heading p { font-size: 14px; }
+.workspace-main .section-heading h2 { font-size: 19px; }
+.workspace-main :is(.primary, .secondary, .danger, .site-edit-button, .delete-button) { font-size: 13px; }
+.workspace-main :is(.breadcrumbs, .stat-top, .table-count, .table-footer, .dashboard-footer) { font-size: 12px; }
+.workspace-main .stat-card > p { font-size: 13px; }
+.workspace-main :is(.sites-table td, .site-account-table td, .desktop-admin-table td, .table-person strong) { font-size: 14px; }
+.workspace-main :is(.sites-table th, .site-account-table th, .desktop-admin-table th) { font-size: 11px; }
+.workspace-main :is(.site-table-url, .saved-session-label, .unsaved-session-label, .browser-running, .site-period-label, .field label, .field-hint, .alert, .automation-message, .automation-hint) { font-size: 13px; }
+.workspace-main :is(.field input, .field select, .search-field input) { font-size: 14px; }
+.workspace-main :is(.table-person small, .site-period-hint, .automation-progress, .automation-state, .period-schedule-card > small, .period-site-list span, .period-site-list small) { font-size: 12px; }
+.workspace-main :is(.period-schedule-card > p, .period-site-list strong, .period-schedule-title strong) { font-size: 14px; }
+.workspace-main .automation-current strong { font-size: 14px; }
+.workspace-main .automation-current small { font-size: 11px; }
+.workspace-main .automation-history :is(td, td strong, .history-message, .history-run-top p, .history-metrics dt, .history-pagination, .history-actions .secondary, .history-actions .delete-button) { font-size: 13px; }
+.workspace-main .automation-history :is(td small, th, .history-badge, .history-run-id, .history-mode-label) { font-size: 11px; }
+.workspace-main .automation-history :is(.history-results-heading h3, .history-heading h2) { font-size: 17px; }
+.workspace-main .theme-toggle { width: 40px; height: 40px; min-width: 40px; border-color: #e3e8ed; background: #fff; color: #758197; }
+.workspace-main .theme-toggle:hover { background: #f1f5eb; color: #698447; }
+
+/* Night mode uses the existing dark sidebar with a separate workspace palette. */
+html[data-theme="dark"] .app-shell { --background: #101720; --foreground: #dce5ef; --line: #293442; background: #101720; color: #dce5ef; color-scheme: dark; }
+html[data-theme="dark"] .workspace-header { background: #171f2a; border-color: #293442; }
+html[data-theme="dark"] .workspace-main { background: #101720; }
+html[data-theme="dark"] .loading-screen { background: #101720; color: #dce5ef; }
+html[data-theme="dark"] .loading-screen :is(h1, p) { color: #b9c9dc; }
+html[data-theme="dark"] .app-shell .skip-link { background: #253446; color: #e5edf6; }
+html[data-theme="dark"] .workspace-main .site-accounts-panel > .section-heading { background: #1d2b37; border-color: #304152; }
+html[data-theme="dark"] .app-shell :is(.panel, .stat-card, .site-accounts-panel, .modal, .admin-mobile-card) { background: #19232f; border-color: #2c3847; color: #dce5ef; box-shadow: 0 2px 8px #00000012; }
+html[data-theme="dark"] .app-shell :is(.page-heading h1, .section-heading h2, .empty-state h3, .account-overview h2, .modal-header h2, .profile-panel h2, .table-person strong, .stat-value, .site-card h3, .breadcrumbs strong) { color: #e5edf6; }
+html[data-theme="dark"] .workspace-main :is(p, .breadcrumbs, .stat-top, .date-cell, .table-footer, .dashboard-footer, .field-hint, .table-count, .profile-details dt, .profile-details dd) { color: #9caec1; }
+html[data-theme="dark"] .app-shell :is(.secondary, .site-edit-button) { background: #202d3b; color: #c2cfdf; border-color: #364557; box-shadow: none; }
+html[data-theme="dark"] .app-shell :is(.secondary, .site-edit-button):hover:not(:disabled) { background: #29394b; border-color: #4a5d74; }
+html[data-theme="dark"] .workspace-main .primary, html[data-theme="dark"] .app-shell .modal .primary { background: #c9e99a; color: #1e321c; box-shadow: none; }
+html[data-theme="dark"] .workspace-main .primary:hover:not(:disabled), html[data-theme="dark"] .app-shell .modal .primary:hover:not(:disabled) { background: #dbf4b5; }
+html[data-theme="dark"] .app-shell :is(.field input, .field select, .search-field, .search-field input) { background: #121c27; border-color: #344356; color: #dce5ef; }
+html[data-theme="dark"] .app-shell :is(.field label, .modal-description, .profile-details, .settings-form-footer) { color: #b5c4d5; }
+html[data-theme="dark"] .app-shell .field input::placeholder, html[data-theme="dark"] .app-shell .search-field input::placeholder { color: #72869c; }
+html[data-theme="dark"] .app-shell .field input:focus { border-color: #91b766; box-shadow: 0 0 0 3px #a8d37516; }
+html[data-theme="dark"] .app-shell :is(.sites-table th, .site-account-table th, .desktop-admin-table th, .table-footer, .settings-form-footer) { background: #15202c; color: #93a6ba; border-color: #2b3747; }
+html[data-theme="dark"] .workspace-main :is(td, th, .section-heading, .table-toolbar, .profile-details > div, .form-divider, .table-footer) { border-color: #2b3747; }
+html[data-theme="dark"] .workspace-main :is(.sites-table td, .site-account-table td, .desktop-admin-table td, .site-table-url) { color: #b6c6d8; }
+html[data-theme="dark"] .workspace-main :is(.sites-table tbody tr:hover, .site-account-table tbody tr:hover, .desktop-admin-table tbody tr:hover, .selected-site-row) { background: #203043; }
+html[data-theme="dark"] .workspace-main :is(.stat-icon, .site-table-symbol, .empty-icon, .section-icon, .profile-avatar, .avatar, .role-badge, .count-pill, .site-period-label.is-configured) { background: #283a2e; color: #b4cd94; border-color: #3c5140; }
+html[data-theme="dark"] .workspace-main :is(.saved-session-label, .browser-running) { color: #aed087; }
+html[data-theme="dark"] .workspace-main .unsaved-session-label { color: #e3a18f; }
+html[data-theme="dark"] .workspace-main :is(.icon-button, .password-toggle) { color: #9bacbf; }
+html[data-theme="dark"] .workspace-main :is(.icon-button, .password-toggle):hover { background: #2b3a4d; color: #dce5ef; }
+html[data-theme="dark"] .workspace-main .theme-toggle { background: #253344; border-color: #394b62; color: #edcc85; }
+html[data-theme="dark"] .app-shell :is(.alert.error, .delete-warning-icon) { background: #39242e; color: #f0a8b2; border-color: #5e3543; }
+html[data-theme="dark"] .app-shell .alert.success { background: #24382b; color: #b5d99b; border-color: #3c5640; }
+html[data-theme="dark"] .workspace-main :is(.site-table-actions .delete-button, .delete-button:hover) { background: #38272e; color: #e59ba5; border-color: #553743; }
+html[data-theme="dark"] .app-shell .modal::backdrop { background: #050910b3; }
+html[data-theme="dark"] .workspace-main :is(.automation-toggle, .automation-state, .site-period-label, .admin-badge, .automation-soon) { background: #233140; color: #afbed0; border-color: #364659; }
+html[data-theme="dark"] .workspace-main .automation-state.is-running { background: #30462b; color: #c6e2a9; }
+html[data-theme="dark"] .workspace-main :is(.period-schedule-card, .automation-current, .profile-note) { background: #1e3028; border-color: #354b38; color: #b8cf9e; }
+html[data-theme="dark"] .workspace-main :is(.period-schedule-title, .period-schedule-title strong, .automation-current strong) { color: #c3dca8; }
+html[data-theme="dark"] .workspace-main :is(.period-site-list > div, .period-schedule-title > span, .automation-modes .period-active) { background: #26392e; border-color: #3b5141; color: #c1d6a9; }
+html[data-theme="dark"] .workspace-main :is(.period-site-list strong, .period-site-list small, .period-site-list span, .period-schedule-card > small) { color: #a4b69c; }
+html[data-theme="dark"] .workspace-main .automation-history :is(.history-run-summary, .history-metrics) { background: #1d2e27; border-color: #34483a; }
+html[data-theme="dark"] .workspace-main .automation-history :is(.history-run-top h3, .history-metrics dd, td strong, .history-results-heading h3) { color: #dce7d1; }
+html[data-theme="dark"] .workspace-main .automation-history :is(td, td small, .history-message, .history-run-id, .history-metrics dt, .history-run-top h3 > span) { color: #a4b2c2; }
+html[data-theme="dark"] .workspace-main .automation-history :is(.history-metrics > div + div, .history-table-scroll, td, th, tbody tr, .history-run-top .delete-button) { border-color: #334253; }
+html[data-theme="dark"] .workspace-main .automation-history :is(th, .history-site-icon, .history-mode-label, .history-pagination > span:not(:first-child), .history-badge) { background: #233243; color: #a8bacd; border-color: #34475a; }
+html[data-theme="dark"] .workspace-main .automation-history :is(.history-heading-icon, .history-count, .history-completed) { background: #2b402d; color: #bed999; border-color: #3e5540; }
+html[data-theme="dark"] .workspace-main .automation-history :is(.history-failed, .history-login-required, .history-interrupted, .history-delete-all, .history-run-top .delete-button) { background: #382831; color: #e8a1ab; border-color: #583c48; }
+html[data-theme="dark"] .workspace-main .automation-history tbody tr:hover { background: #202f3f; }
+html[data-theme="dark"] .workspace-main .automation-history .history-pagination .secondary { background: #202d3b; color: #c2cfdf; border-color: #364557; }
+html[data-theme="dark"] .workspace-main .automation-history .history-running { background: #253a55; color: #a2c5f5; border-color: #3b5370; }
+@media(max-width:767px) {
+  .workspace-main :is(.field input, .field select, .search-field input) { font-size: 16px; }
+  .workspace-main .section-heading h2 { font-size: 18px; }
+  .workspace-main .theme-toggle { width: 38px; height: 38px; min-width: 38px; }
+  .workspace-main .automation-history :is(td, td strong, .history-message) { font-size: 12px; }
+}
